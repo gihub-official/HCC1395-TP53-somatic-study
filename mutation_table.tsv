@@ -1,0 +1,9 @@
+chrom	pos	rsid	ref	alt	gene	consequence	impact	coding_change	protein_change	tumour_AF	tumour_depth	tumour_alt_reads	tumour_QUAL	normal_AF	normal_depth	normal_alt_reads	clinvar_significance	clinvar_review	clinvar_conditions	clinvar_alleleid
+chr17	7072534	rs1387299659	G	A	CLEC10A	downstream_gene_variant	MODIFIER	c.*2520C>T	-	0.354	79	28	618.7	0.0	60	0			None	
+chr17	7138200	not resolved	G	A	RPL7AP64	upstream_gene_variant	MODIFIER	n.-2730G>A	-	0.344	32	11	242.8	0.0	35	0			None	
+chr17	7588500	not resolved	G	C	SOX15	missense_variant	MODERATE	c.580C>G	p.Gln194Glu	0.755	49	37	1035.8	0.0	46	0			None	
+chr17	7622521	not resolved	C	T	SAT2	downstream_gene_variant	MODIFIER	c.*3926G>A	-	0.333	36	12	221.7	0.0	30	0			None	
+chr17	7675088	rs28934578	C	T	TP53	missense_variant	MODERATE	c.524G>A	p.Arg175His	1.0	61	61	2087.9	0.0	47	0	Pathogenic	reviewed_by_expert_panel	TP53-related disorder|Colorectal cancer|Glioma susceptibility 1|Familial cancer of breast|Bone marrow failure syndrome 5|Hepatocellular carcinoma|Carcinoma of pancreas|Choroid plexus papilloma|Li-Fraumeni syndrome 1|Basal cell carcinoma, susceptibility to, 7|Adrenocortical carcinoma, hereditary|Nasopharyngeal carcinoma|Bone osteosarcoma|Gastric cancer|Lip and oral cavity carcinoma|Hereditary cancer-predisposing syndrome|not provided|Malignant tumor of esophagus|Ovarian neoplasm|Squamous cell carcinoma of the head and neck|Li-Fraumeni syndrome	27413
+chr17	7807669	not resolved	C	G	DNAH2	intron_variant	MODIFIER	c.9729+83C>G	-	0.982	56	55	1859.4	0.0	45	0			None	
+chr17	7809566	not resolved	C	T	DNAH2	intron_variant	MODIFIER	c.9729+1980C>T	-	0.696	69	48	1395.6	0.0	56	0			None	
+chr17	7813292	rs2151314833	G	T	DNAH2	intron_variant	MODIFIER	c.9730-3279G>T	-	0.25	20	5	69.2	0.0	23	0			None	
