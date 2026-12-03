@@ -1,0 +1,14 @@
+reference chromosomes:
+	chr17_7000000_8000000 (total length: 1000000 bp, total length without N's: 1000000 bp, maximal covered length: 992436 bp)
+
+total genome size: 1000000
+
+gap min size: 50
+partial gene/operon min size: 100
+
+
+
+assembly                 | genome    | duplication | gaps      | genes     | partial   | operons   | partial   |
+                         | fraction  | ratio       | number    |           | genes     |           | operons   |
+========================================================================================================================
+contigs                  | 99.244    | 1.001       | 25        | -         | -         | -         | -         |
