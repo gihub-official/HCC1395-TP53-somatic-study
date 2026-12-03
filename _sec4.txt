@@ -1,0 +1,135 @@
+FreeBayes produced 2,668 raw calls in the tumour and 3,159 in the normal. The larger normal count reflects germline heterozygosity of a lymphoblastoid line, not a quality problem. Applying depth, allele-fraction and normal-exclusion criteria left 8 somatic single-nucleotide variants.
+All eight passed with zero alt-supporting reads in the matched normal, at normal depths of 23–60×. The depth evidence is in Figure 1: coverage runs smoothly across the window, tumour median 58.9× and normal median 51.9×, with 99.24% and 99.01% of positions at or above 20×, and the TP53 coding region at 57.6× and 52.3×. There is no dropout or collapse at the TP53 locus, so these calls do not sit on a coverage artifact.
+The eight variants fall into three groups.
+The driver. TP53 c.524G&gt;A, p.Arg175His, at chr17:7,675,088, rs28934578: tumour allele fraction 1.000 at 61×, no support in the normal at 47×. ClinVar classifies it Pathogenic with expert-panel review. It is the only variant here with an established clinical classification and the only one at allele fraction 1.000.
+The uncertain missense. SOX15 c.580C&gt;G, p.Gln194Glu, at chr17:7,588,500, allele fraction 0.755 at 49×. SOX15 encodes a transcription factor. The variant is absent from ClinVar, and this analysis provides no functional evidence either way. It is a variant of uncertain significance and should be reported as one.
+The passengers. Five intronic or flanking variants: three in DNAH2 introns (allele fractions 0.982, 0.696, 0.250), one downstream of CLEC10A (0.354), one upstream of RPL7AP64 (0.344), one downstream of SAT2 (0.333). SnpEff assigns all MODIFIER impact. These fit background mutational burden in an unstable tumour, not selection.
+Figure 2 makes the somatic argument directly: every variant has a dot at 0.00 in the matched-normal lane. Table 1 gives the complete call set.
+The spread of allele fractions from 0.250 to 1.000 is informative in itself. A uniform clonal population would not produce it, which points to a mixture of clonal, subclonal and copy-number-affected events. I did not convert these allele fractions to cancer cell fractions; see Limitations.
+ 
+ 
+ 
+ 
+Figure 2. Variant allele fraction for all eight somatic SNVs in tumour vs matched normal. Every variant is present in the tumour and absent from the matched normal, the direct evidence for somatic origin. TP53 p.Arg175His sits at allele fraction 1.000.
+ 
+ 
+ 
+Table 1. The complete somatic call set. Eight single-nucleotide variants in HCC1395 relative to matched normal HCC1395BL, with SnpEff consequence, tumour and normal depth and allele fraction, and ClinVar classification. All variants have zero alt-supporting reads in the normal.
+ 
+Position (chr17)
+rsID
+Ref
+Alt
+Gene
+Consequence
+Coding
+Protein
+Tumour AF
+Tumour DP
+Normal AF
+Normal DP
+ClinVar
+7,072,534
+rs1387299659
+G
+A
+CLEC10A
+downstream
+c.*2520C&gt;T
+—
+0.354
+79
+0.00
+60
+not in ClinVar
+7,138,200
+—
+G
+A
+RPL7AP64
+upstream
+n.-2730G&gt;A
+—
+0.344
+32
+0.00
+35
+not in ClinVar
+7,588,500
+—
+G
+C
+SOX15
+missense
+c.580C&gt;G
+p.Gln194Glu
+0.755
+49
+0.00
+46
+not in ClinVar
+7,622,521
+—
+C
+T
+SAT2
+downstream
+c.*3926G&gt;A
+—
+0.333
+36
+0.00
+30
+not in ClinVar
+7,675,088
+rs28934578
+C
+T
+TP53
+missense
+c.524G&gt;A
+p.Arg175His
+1.000
+61
+0.00
+47
+Pathogenic (expert panel)
+7,807,669
+—
+C
+G
+DNAH2
+intronic
+c.9729+83C&gt;G
+—
+0.982
+56
+0.00
+45
+not in ClinVar
+7,809,566
+—
+C
+T
+DNAH2
+intronic
+c.9729+1980C&gt;T
+—
+0.696
+69
+0.00
+56
+not in ClinVar
+7,813,292
+rs2151314833
+G
+T
+DNAH2
+intronic
+c.9730-3279G&gt;T
+—
+0.250
+20
+0.00
+23
+not in ClinVar
