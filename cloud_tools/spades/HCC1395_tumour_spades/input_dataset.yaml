@@ -1,0 +1,7 @@
+- "left reads":
+  - "/root/omicsboard-workspaces/latYoJHEcIURR8bHGr0Jcqcd3ip1/HCC1395TP53somaticstudy/HCC1395_tumour_R1.trim.fastq.gz"
+  "number": !!int "1"
+  "orientation": "fr"
+  "right reads":
+  - "/root/omicsboard-workspaces/latYoJHEcIURR8bHGr0Jcqcd3ip1/HCC1395TP53somaticstudy/HCC1395_tumour_R2.trim.fastq.gz"
+  "type": "paired-end"
