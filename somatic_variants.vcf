@@ -1,0 +1,20 @@
+##fileformat=VCFv4.2
+##source=OmicsboardLab_somatic_filter
+##reference=chr17
+##contig=<ID=17>
+##INFO=<ID=AF,Number=A,Type=Float,Description="Allele fraction in tumour">
+##INFO=<ID=DP,Number=1,Type=Integer,Description="Read depth in tumour">
+##INFO=<ID=AO,Number=A,Type=Integer,Description="Alt observation count">
+##INFO=<ID=NALT_DP,Number=1,Type=Integer,Description="Depth in matched normal">
+##INFO=<ID=NALT_AO,Number=A,Type=Integer,Description="Alt count in matched normal">
+##FILTER=<ID=PASS,Description="Somatic filter passed">
+##FORMAT=<ID=GT,Number=1,Type=String,Description="Genotype">
+#CHROM	POS	ID	REF	ALT	QUAL	FILTER	INFO	FORMAT	HCC1395_tumour
+17	7072534	.	G	A	618.68	PASS	AF=0.3544;DP=79;AO=28;NALT_DP=60;NALT_AO=0	GT	0/1
+17	7138200	.	G	A	242.79	PASS	AF=0.3438;DP=32;AO=11;NALT_DP=35;NALT_AO=0	GT	0/1
+17	7588500	.	G	C	1035.82	PASS	AF=0.7551;DP=49;AO=37;NALT_DP=46;NALT_AO=0	GT	0/1
+17	7622521	.	C	T	221.74	PASS	AF=0.3333;DP=36;AO=12;NALT_DP=30;NALT_AO=0	GT	0/1
+17	7675088	.	C	T	2087.93	PASS	AF=1.0000;DP=61;AO=61;NALT_DP=47;NALT_AO=0	GT	1/1
+17	7807669	.	C	G	1859.37	PASS	AF=0.9821;DP=56;AO=55;NALT_DP=45;NALT_AO=0	GT	1/1
+17	7809566	.	C	T	1395.58	PASS	AF=0.6957;DP=69;AO=48;NALT_DP=56;NALT_AO=0	GT	0/1
+17	7813292	.	G	T	69.22	PASS	AF=0.2500;DP=20;AO=5;NALT_DP=23;NALT_AO=0	GT	0/1
